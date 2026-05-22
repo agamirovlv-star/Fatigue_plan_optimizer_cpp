@@ -1,0 +1,15 @@
+# Material and testing parameters
+sigma_inf 250.0
+C 800.0
+m 0.12
+a 0.08
+alpha 0.8
+lgN_levels 5.0 5.5 6.0 6.5 7.0
+N0_list 100000.0
+C1 1000.0
+C3 1000.0
+f 1000.0
+eps 0.2
+gamma 0.1
+t_quantile 2.0
+n_simulations 700
